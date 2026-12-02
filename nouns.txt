@@ -1,0 +1,6 @@
+robot
+box
+calendar
+potatoes
+laptop
+
