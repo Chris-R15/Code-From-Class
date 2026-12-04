@@ -9,13 +9,13 @@ def movie_data(filename):
     Return Value: A list of lists containg the realtional data
     '''
 
-    holiday_movies = []
+    movie_data = []
 
-    movie_file = open(filename ,'r')
+    holiday_movies = open(filename ,'r')
 
-    movie_file.readline()       # Skip the header row in the file
+    holiday_movies.readline()       # Skip the header row in the file
 
-    for line in movie_file:     # A line from the file as a string
+    for line in holiday_movies:     # A line from the file as a string
         line = line.strip().split(',')  # line is now a list
 
         for i in range(1,5):
@@ -26,11 +26,11 @@ def movie_data(filename):
         for i in range(6,8):
             line[i] = float(line[i])
 
-        holiday_movies.append(line)
+        movie_data.append(line)
 
-    return holiday_movies
+    return movie_data
 
-    movie_file.close()
+    holiday_movies.close()
 
 if __name__ == "__main__":
     file = "holiday_movie_sales.csv"
